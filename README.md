@@ -82,4 +82,4 @@ Les équipes d'infrastructure doivent restreindre sans délai la configuration d
 
 ***
 
-© 2026 TAVARDT. Tous droits réservés.
+© 2027 TAVARDT. Tous droits réservés.
